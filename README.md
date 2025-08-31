@@ -1,4 +1,4 @@
-# 🎯 목표
+# �� My Hobby Helper
 
 개인 취미 생활을 편리하게 즐기기 위한 **토이 프로젝트** 개발
 
@@ -8,25 +8,50 @@
 
 ---
 
-# 📌 서비스 기획 (나중에는 서비스 설명으로 변경)
+## 🚀 시작하기
 
-> ## ✅ **1. Todo List**
->
-> **할 일 목록을 생성하고 관리할 수 있는 서비스 구현**
+### 환경 요구사항
 
-- 단계
-  - 시작 (to start)
-  - 진행 (in progress)
-  - 완료 (done)
-- 단계를 쉽고 자유롭게 변경할 수 있도록 `드래그앤드롭` 기능 제공
-- `기본 스타일` / `심플 스타일` 버전 구분하여 제공
-  - 기본 스타일 : `태그`, `중요도`를 활용하여 어떤 유형의 할 일인지 직관성 제공
-  - 심플 스타일 : 평범한 스타일로 제공 (직관성 보장 X)
-- 각 단계에서 정렬 기능 제공
-- 검색 기능 제공
-  - 검색창에 입력 시 검색창 아래에 "검색중" 이라는 키워드로 특정 상태에 돌입했다는 것을 알려줌 (깜빡깜빡, 눈에 띄는 색)
-  - 각 단계에서 검색 키워드에 맞는 리스트 표출
-  - 검색창 내용을 지우면 원상태 복구
-- (가능하면) 달력에서 어떤 할 일 목록이 있는지 볼 수 있는 기능 제공
-- (가능하면) 뽀모도로 기능 제공
-- ※ 벤치마킹 사이트 : https://www.behance.net/gallery/204308293/Todo-list-dashboard-design?tracking_source=search_projects|todo+list&l=0
+- Node.js 18.0.0 이상
+- npm 또는 yarn 패키지 매니저
+- Git
+
+### 설치 및 실행
+
+```bash
+# 1. 저장소 클론
+git clone [repository-url]
+cd next-my-hobby-helper
+
+# 2. 의존성 설치
+npm install
+# 또는
+yarn install
+
+# 3. 개발 서버 실행
+npm run dev
+# 또는
+yarn dev
+```
+
+### 사용 가능한 스크립트
+
+- `npm run dev` - 개발 서버 실행 (Turbopack 사용)
+- `npm run build` - 프로덕션 빌드
+- `npm run start` - 프로덕션 서버 실행
+- `npm run lint` - ESLint 실행
+
+---
+
+## 🛠 기술 스택
+
+- **Framework**: Next.js 15.1.6 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **State Management**: Zustand + Recoil
+- **UI Components**: Atomic Design 패턴
+- **Build Tool**: Turbopack (개발 모드)
+
+---
+
+## 📁 프로젝트 구조
